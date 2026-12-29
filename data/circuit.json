@@ -1,0 +1,22 @@
+{
+  "id": "nordschleife",
+  "name": "Nürburgring Nordschleife",
+  "layout": "Full circuit",
+  "country": "Germany",
+  "city": "Nürburg",
+  "lengthM": 20778.37,
+  "turns": 68,
+  "direction": "clockwise",
+  "dataUrl": "/tracks/nordschleife/track_data.json",
+  "credit": {
+    "title": "Nürburgring Nordschleife",
+    "author": "Alp Yalay for LibreCorsa",
+    "url": "https://github.com/librecorsa/nordschleife",
+    "short": "Nürburgring Nordschleife by LibreCorsa",
+    "license": "CC BY-NC-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+    "note": "Built from laser survey data by Alp Yalay for LibreCorsa. Terrain, laser points, aerial photos and buildings: © GeoBasis-DE / LVermGeoRP 2025, dl-de/by-2-0, www.lvermgeo.rlp.de [data edited]. Corner names: © OpenStreetMap contributors, ODbL. Texture grain, leaves and bark: Poly Haven and ambientCG, CC0."
+  },
+  "type": "permanent",
+  "quality": "sim"
+}
