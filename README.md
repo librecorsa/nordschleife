@@ -23,6 +23,7 @@
   <img alt="68 corners" src="https://img.shields.io/badge/corners-68-F5F7FA?labelColor=08090D" />
   <img alt="glTF 2.0" src="https://img.shields.io/badge/format-glTF%202.0-00E5FF?labelColor=08090D" />
   <a href="LICENSE"><img alt="CC BY-NC-SA 4.0" src="https://img.shields.io/badge/licence-CC%20BY--NC--SA%204.0-FF2A3C?labelColor=08090D" /></a>
+  <a href="https://buymeacoffee.com/alpyalayg"><img alt="Buy me a coffee" src="https://img.shields.io/badge/buy%20me%20a%20coffee-alpyalayg-FFDD00?labelColor=08090D&logo=buymeacoffee&logoColor=white" /></a>
 </p>
 
 </div>
@@ -94,6 +95,10 @@ Names © OpenStreetMap contributors.
 ```
 
 [ATTRIBUTION.md](ATTRIBUTION.md) lists everything it was made from. Want to use it in something you sell? [Ask me](https://github.com/librecorsa/librecorsa/discussions).
+
+## Support my work
+
+This is free, and so is the game it comes from. If it saved you some work, you can [buy me a coffee](https://buymeacoffee.com/alpyalayg). You don't have to.
 
 ## Help
 
