@@ -41,6 +41,12 @@ Names tell you what a part is. Long parts are cut into pieces along the lap, wit
 | `lane_decal`, `seal_decal`, `skid_decal`, `graffiti`, `startline_decal` | What's painted or worn on the road. They lie a few millimetres above it |
 | `sign…`, `billboard…`, `bridge_…`, `gantry…`, `house_…`, `stand_t`, `castle` | Signs, bridges, buildings |
 
+### The grain of the ground
+
+`ground_grass`, `ground_bank` and `ground_forest` take their colour from the vertices. The picture in their emission slot is the grain of the ground and doesn't glow, because its strength is 0. LibreCorsa multiplies it with the colour and divides by its average (`groundDetail.mean` in the material's extras), one picture every `groundDetail.tileM` metres. If your engine doesn't, connect it yourself: the texture coordinates already fit.
+
+In `nordschleife-web.glb` these parts have no texture coordinates, since the game works them out from the position. A strict glTF checker reports that; three.js loads the file fine.
+
 ### The forest list
 
 `nordschleife-forest.csv.gz` has one line per plant: `kind`, position `x, y, z`, turn as a quaternion `qx, qy, qz, qw`, size `sx, sy, sz` and a colour `tint_r, tint_g, tint_b` that multiplies the texture. `kind` is the name of the model without its level: `beech_a` is `beech_a_LOD0` to `beech_a_LOD3`, `grass` is `grass0` to `grass2`.
