@@ -104,4 +104,6 @@ This is free, and so is the game it comes from. If it saved you some work, you c
 
 If you know the place and something is off, open an issue with the spot on the lap and a photo you took yourself. If you made something with it, I'd love to see it: [Discord](https://discord.gg/hCZCvsksgH), [r/librecorsa](https://www.reddit.com/r/librecorsa/).
 
+From [LibreCorsa](https://librecorsa.org), created by [Velosoft Studios](https://velosoft.dev).
+
 Nürburgring and Nordschleife are names of the circuit's owner, who has no part in this project.
